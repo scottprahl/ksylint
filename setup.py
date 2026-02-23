@@ -19,13 +19,13 @@ setup(
         ],
     },
     install_requires=[
-        "yamllint==1.17.0",
-        "jsonschema==3.0.2",
-        "PyYAML==5.4",
+        "yamllint>=1.17,<2",
+        "jsonschema>=4,<5",
+        "PyYAML>=6,<7",
     ],
     package_data={
         'ksylint': ['ksy_schema.json'],
     },
     zip_safe=False,
-    python_requires='>=3.6',
+    python_requires='>=3.8',
 )
